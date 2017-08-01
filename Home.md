@@ -7,3 +7,6 @@
 Ответы на самые частые вопросы находятся тут: [FAQ](FAQ)
 
 Официальный канал ПМ в Telegram: https://t.me/moshelper
+
+Сводная таблица по штрафам. Спасибо @cdima.
+![Штрафы](https://user-images.githubusercontent.com/30047028/28821306-9d935886-76bd-11e7-80cb-9f5478e4fd71.jpg)
