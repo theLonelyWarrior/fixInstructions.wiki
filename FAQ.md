@@ -22,3 +22,6 @@
 
 [Q7.](#Q7) Я увидел машину на тротуаре (на газоне, на платной парковке) без номеров. Что делать?
 > Надо звонить в МАДИ по телефону **(495) 540-76-56 доб.1**. Вот [документ, описывающий критерии для эвакуации](https://user-images.githubusercontent.com/30047028/28823963-a6883dc0-76c8-11e7-8a18-37feeea081d5.jpg)
+
+[Q8.](#Q8) Где купить призму?
+> https://ru.aliexpress.com/item/90-Degrees-Turning-Periscope-Lens-Clip-Glass-Lens-Cover-for-iPhone-6-6s-6-Plus-6s/32728342010.html
