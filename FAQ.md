@@ -27,4 +27,4 @@
 > https://ru.aliexpress.com/item/90-Degrees-Turning-Periscope-Lens-Clip-Glass-Lens-Cover-for-iPhone-6-6s-6-Plus-6s/32728342010.html
 
 [Q9.](#Q9) Почему у меня фиксации то отклоняют, то принимают? Какая закономерность?
-![thebest](https://user-images.githubusercontent.com/30047028/31535844-47be395e-b005-11e7-8a5d-8ac0f8280dfe.jpg)
+> ![thebest](https://user-images.githubusercontent.com/30047028/31535844-47be395e-b005-11e7-8a5d-8ac0f8280dfe.jpg)
