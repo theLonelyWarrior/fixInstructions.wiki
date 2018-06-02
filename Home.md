@@ -10,3 +10,15 @@
 
 Сводная таблица по штрафам. Спасибо @cdima.
 ![Штрафы](https://user-images.githubusercontent.com/30047028/28821306-9d935886-76bd-11e7-80cb-9f5478e4fd71.jpg)
+
+## Внимание!
+Обязательно проверьте, что Помощник Москвы не обрезал картинку номера после распознавания. **Все фиксации с такой обрезкой будут отклонены!**
+
+Пример неверной обрезки:
+
+![wrong2](https://user-images.githubusercontent.com/30047028/40880513-1f74e368-66bb-11e8-9ab4-dd231f33f429.jpg)
+
+Ещё примеры: 
+[[1]](https://user-images.githubusercontent.com/30047028/40880510-1f2df02a-66bb-11e8-9301-cd0678862b70.jpg), 
+[[2]](https://user-images.githubusercontent.com/30047028/40880511-1f567f86-66bb-11e8-9fc2-0913c00b2fb7.jpg), 
+[[3]](https://user-images.githubusercontent.com/30047028/40880514-1f95b7c8-66bb-11e8-8ecd-4e735f8b5724.jpg)
